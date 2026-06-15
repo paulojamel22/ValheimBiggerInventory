@@ -1,0 +1,24 @@
+## .NET Framework
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+## Build output
+*.dll
+*.exe
+*.pdb
+
+## Valheim references (local)
+packages/
+
+## IDE
+.idea/
+*.swp
+*~
+
+## OS
+Thumbs.db
+.DS_Store

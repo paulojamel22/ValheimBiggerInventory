@@ -1,0 +1,783 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "Plugin.cs",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "plugin",
+      "community": 1,
+      "norm_label": "plugin.cs"
+    },
+    {
+      "label": "ValheimBiggerInventory",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "plugin_valheimbiggerinventory",
+      "community": 1,
+      "norm_label": "valheimbiggerinventory"
+    },
+    {
+      "label": "BiggerInventoryPlugin",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "plugin_biggerinventoryplugin",
+      "community": 1,
+      "norm_label": "biggerinventoryplugin"
+    },
+    {
+      "label": "BaseUnityPlugin",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast",
+      "id": "baseunityplugin",
+      "community": 1,
+      "norm_label": "baseunityplugin"
+    },
+    {
+      "label": "string",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "string",
+      "community": 1,
+      "norm_label": "string"
+    },
+    {
+      "label": ".Awake()",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "plugin_biggerinventoryplugin_awake",
+      "community": 1,
+      "norm_label": ".awake()"
+    },
+    {
+      "label": "InventoryConstructorPatch",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "plugin_inventoryconstructorpatch",
+      "community": 1,
+      "norm_label": "inventoryconstructorpatch"
+    },
+    {
+      "label": ".Prefix()",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "plugin_inventoryconstructorpatch_prefix",
+      "community": 1,
+      "norm_label": ".prefix()"
+    },
+    {
+      "label": "InventoryGridAwakePatch",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "plugin_inventorygridawakepatch",
+      "community": 1,
+      "norm_label": "inventorygridawakepatch"
+    },
+    {
+      "label": ".Postfix()",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "plugin_inventorygridawakepatch_postfix",
+      "community": 1,
+      "norm_label": ".postfix()"
+    },
+    {
+      "label": "InventoryGrid",
+      "file_type": "code",
+      "source_file": "Plugin.cs",
+      "source_location": "L51",
+      "_origin": "ast",
+      "id": "inventorygrid",
+      "community": 1,
+      "norm_label": "inventorygrid"
+    },
+    {
+      "label": "ValheimBiggerInventory.csproj",
+      "file_type": "code",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "valheimbiggerinventory",
+      "community": 4,
+      "norm_label": "valheimbiggerinventory.csproj"
+    },
+    {
+      "label": "net462",
+      "file_type": "concept",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "framework_net462",
+      "community": 4,
+      "norm_label": "net462"
+    },
+    {
+      "label": "Microsoft.NET.Sdk",
+      "file_type": "concept",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "source_location": null,
+      "_origin": "ast",
+      "id": "sdk_microsoft_net_sdk",
+      "community": 4,
+      "norm_label": "microsoft.net.sdk"
+    },
+    {
+      "label": "build.ps1",
+      "file_type": "code",
+      "source_file": "build.ps1",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "build",
+      "community": 6,
+      "norm_label": "build.ps1"
+    },
+    {
+      "label": ".NETFramework,Version=v4.6.2.AssemblyAttributes.cs",
+      "file_type": "code",
+      "source_file": "obj/Release/net462/.NETFramework,Version=v4.6.2.AssemblyAttributes.cs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "net462_netframework_version_v4_6_2_assemblyattributes",
+      "community": 7,
+      "norm_label": ".netframework,version=v4.6.2.assemblyattributes.cs"
+    },
+    {
+      "label": "ValheimBiggerInventory.AssemblyInfo.cs",
+      "file_type": "code",
+      "source_file": "obj/Release/net462/ValheimBiggerInventory.AssemblyInfo.cs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "net462_valheimbiggerinventory_assemblyinfo",
+      "community": 8,
+      "norm_label": "valheimbiggerinventory.assemblyinfo.cs"
+    },
+    {
+      "type": "MOD",
+      "label": "ValheimBiggerInventory mod",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "mod:ValheimBiggerInventory",
+      "community": 0,
+      "norm_label": "valheimbiggerinventory mod"
+    },
+    {
+      "type": "FRAMEWORK",
+      "label": "BepInEx 5 (local DLL refs)",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "framework:BepInEx5",
+      "community": 0,
+      "norm_label": "bepinex 5 (local dll refs)"
+    },
+    {
+      "type": "FRAMEWORK",
+      "label": ".NET Framework 4.6.2",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "framework:net462",
+      "community": 0,
+      "norm_label": ".net framework 4.6.2"
+    },
+    {
+      "type": "LIBRARY",
+      "label": "HarmonyX (via BepInEx)",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "library:HarmonyX",
+      "community": 0,
+      "norm_label": "harmonyx (via bepinex)"
+    },
+    {
+      "type": "CONCEPT",
+      "label": "Player inventory expansion",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "concept:InventoryExpansion",
+      "community": 0,
+      "norm_label": "player inventory expansion"
+    },
+    {
+      "type": "BUILD_SCRIPT",
+      "label": "build.ps1 (hardcoded Valheim path)",
+      "source_file": "build.ps1",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "build:build.ps1",
+      "community": 5,
+      "norm_label": "build.ps1 (hardcoded valheim path)"
+    },
+    {
+      "type": "SOURCE_FILE",
+      "label": "Plugin.cs entrypoint",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "component:Plugin.cs",
+      "community": 0,
+      "norm_label": "plugin.cs entrypoint"
+    },
+    {
+      "type": "PROJECT_FILE",
+      "label": ".csproj (local DLL refs, no NuGet)",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "component:ValheimBiggerInventory.csproj",
+      "community": 0,
+      "norm_label": ".csproj (local dll refs, no nuget)"
+    },
+    {
+      "type": "HARMONY_PATCH",
+      "label": "Inventory ctor Prefix (name, Sprite, w, h)",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "patch:InventoryConstructorPatch",
+      "community": 3,
+      "norm_label": "inventory ctor prefix (name, sprite, w, h)"
+    },
+    {
+      "type": "HARMONY_PATCH",
+      "label": "InventoryGrid Awake Postfix",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "patch:InventoryGridAwakePatch",
+      "community": 2,
+      "norm_label": "inventorygrid awake postfix"
+    },
+    {
+      "type": "CONFIG",
+      "label": "ExtraRows config (default 4)",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "config:ExtraRows",
+      "community": 0,
+      "norm_label": "extrarows config (default 4)"
+    },
+    {
+      "type": "CONFIG",
+      "label": "ExtraColumns config (default 0)",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "config:ExtraColumns",
+      "community": 0,
+      "norm_label": "extracolumns config (default 0)"
+    },
+    {
+      "type": "GAME_CLASS",
+      "label": "Valheim Inventory class",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "target:Inventory",
+      "community": 3,
+      "norm_label": "valheim inventory class"
+    },
+    {
+      "type": "GAME_CLASS",
+      "label": "Valheim InventoryGrid UI class",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "target:InventoryGrid",
+      "community": 2,
+      "norm_label": "valheim inventorygrid ui class"
+    },
+    {
+      "type": "CONCEPT",
+      "label": "All players need mod for MP sync",
+      "source_file": "AGENTS.md",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "concept:MultiplayerSync",
+      "community": 0,
+      "norm_label": "all players need mod for mp sync"
+    },
+    {
+      "type": "KNOWN_LIMIT",
+      "label": "InventoryGui panel may clip extra rows",
+      "source_file": "AGENTS.md",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "limit:InventoryGuiClipping",
+      "community": 0,
+      "norm_label": "inventorygui panel may clip extra rows"
+    },
+    {
+      "type": "KNOWN_LIMIT",
+      "label": "Hotkey bar grid also resized",
+      "source_file": "AGENTS.md",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "limit:HotkeyBarAffected",
+      "community": 0,
+      "norm_label": "hotkey bar grid also resized"
+    },
+    {
+      "type": "CONCEPT",
+      "label": "Player inventory 8x4 vanilla",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "concept:PlayerInventory",
+      "community": 3,
+      "norm_label": "player inventory 8x4 vanilla"
+    },
+    {
+      "type": "PUBLIC_API",
+      "label": "Inventory.GetWidth()",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "api:Inventory.GetWidth",
+      "community": 2,
+      "norm_label": "inventory.getwidth()"
+    },
+    {
+      "type": "PUBLIC_API",
+      "label": "Inventory.GetHeight()",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "api:Inventory.GetHeight",
+      "community": 2,
+      "norm_label": "inventory.getheight()"
+    },
+    {
+      "type": "PUBLIC_API",
+      "label": "InventoryGrid.GetInventory()",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "api:InventoryGrid.GetInventory",
+      "community": 2,
+      "norm_label": "inventorygrid.getinventory()"
+    },
+    {
+      "type": "PUBLIC_FIELD",
+      "label": "InventoryGrid.m_gridRoot (RectTransform)",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "api:InventoryGrid.m_gridRoot",
+      "community": 2,
+      "norm_label": "inventorygrid.m_gridroot (recttransform)"
+    },
+    {
+      "type": "PUBLIC_FIELD",
+      "label": "InventoryGrid.m_elementSpace (float)",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "api:InventoryGrid.m_elementSpace",
+      "community": 2,
+      "norm_label": "inventorygrid.m_elementspace (float)"
+    },
+    {
+      "type": "INSIGHT",
+      "label": "All data fields are private - use public API or Traverse",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "insight:private_fields",
+      "community": 0,
+      "norm_label": "all data fields are private - use public api or traverse"
+    },
+    {
+      "type": "INSIGHT",
+      "label": "Inventory ctor: (string name, Sprite bkg, int w, int h)",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "insight:ctor_params",
+      "community": 3,
+      "norm_label": "inventory ctor: (string name, sprite bkg, int w, int h)"
+    },
+    {
+      "type": "INSIGHT",
+      "label": "InventoryGrid.Awake() is protected - use string name in Harmony",
+      "source_file": "Plugin.cs",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "insight:protected_method",
+      "community": 2,
+      "norm_label": "inventorygrid.awake() is protected - use string name in harmony"
+    },
+    {
+      "type": "BUILD_STEP",
+      "label": "Auto-deploys DLL to BepInEx/plugins/ValheimBiggerInventory/",
+      "source_file": "build.ps1",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "build:build.ps1.deploy",
+      "community": 5,
+      "norm_label": "auto-deploys dll to bepinex/plugins/valheimbiggerinventory/"
+    },
+    {
+      "type": "CONFIG",
+      "label": "BepInEx config file (generated on first run)",
+      "source_file": "AGENTS.md",
+      "confidence": "EXTRACTED",
+      "file_type": "concept",
+      "id": "config:BepInEx.cfg",
+      "community": 0,
+      "norm_label": "bepinex config file (generated on first run)"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "plugin",
+      "target": "plugin_biggerinventoryplugin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "plugin",
+      "target": "plugin_inventoryconstructorpatch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "plugin",
+      "target": "plugin_inventorygridawakepatch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "plugin",
+      "target": "plugin_valheimbiggerinventory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "plugin_biggerinventoryplugin",
+      "target": "baseunityplugin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "plugin_biggerinventoryplugin",
+      "target": "plugin_biggerinventoryplugin_awake",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "field",
+      "source": "plugin_biggerinventoryplugin",
+      "target": "string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "plugin_inventoryconstructorpatch",
+      "target": "plugin_inventoryconstructorpatch_prefix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "plugin_inventorygridawakepatch",
+      "target": "plugin_inventorygridawakepatch_postfix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "Plugin.cs",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "plugin_inventorygridawakepatch_postfix",
+      "target": "inventorygrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "weight": 1.0,
+      "source": "valheimbiggerinventory",
+      "target": "framework_net462",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "ValheimBiggerInventory.csproj",
+      "weight": 1.0,
+      "source": "valheimbiggerinventory",
+      "target": "sdk_microsoft_net_sdk",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "build:build.ps1",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "component:Plugin.cs",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "component:ValheimBiggerInventory.csproj",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "PROVIDES",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "concept:InventoryExpansion",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "REQUIRES",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "concept:MultiplayerSync",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_CONFIG",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "config:BepInEx.cfg",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_CONFIG",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "config:ExtraColumns",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_CONFIG",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "config:ExtraRows",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "framework:BepInEx5",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "TARGETS",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "framework:net462",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_INSIGHT",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "insight:ctor_params",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_INSIGHT",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "insight:private_fields",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_INSIGHT",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "insight:protected_method",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "library:HarmonyX",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_LIMIT",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "limit:HotkeyBarAffected",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "HAS_LIMIT",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "limit:InventoryGuiClipping",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "patch:InventoryConstructorPatch",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "CONTAINS",
+      "confidence": "EXTRACTED",
+      "source": "mod:ValheimBiggerInventory",
+      "target": "patch:InventoryGridAwakePatch",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "PERFORMS",
+      "confidence": "EXTRACTED",
+      "source": "build:build.ps1",
+      "target": "build:build.ps1.deploy",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "MODIFIES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryConstructorPatch",
+      "target": "concept:PlayerInventory",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryConstructorPatch",
+      "target": "insight:ctor_params",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "PATCHES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryConstructorPatch",
+      "target": "target:Inventory",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "api:Inventory.GetHeight",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "api:Inventory.GetWidth",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "api:InventoryGrid.GetInventory",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "api:InventoryGrid.m_elementSpace",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "USES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "api:InventoryGrid.m_gridRoot",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "DEPENDS_ON",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "insight:protected_method",
+      "confidence_score": 1.0
+    },
+    {
+      "type": "PATCHES",
+      "confidence": "EXTRACTED",
+      "source": "patch:InventoryGridAwakePatch",
+      "target": "target:InventoryGrid",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
